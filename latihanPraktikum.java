@@ -19,7 +19,6 @@ public static void main(String[] args) {
 
     System.out.print("Masukkan jumlah SKS: ");
     int sks = input.nextInt();
-
     double bobot = 0;
 
     switch (nilai) {
